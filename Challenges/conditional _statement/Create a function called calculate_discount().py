@@ -1,3 +1,7 @@
+
+''' 
+Create a function called calculate_discount().
+
 Requirements:
 1. Accept price and discount_percentage.
 2. Calculate the discount amount.
