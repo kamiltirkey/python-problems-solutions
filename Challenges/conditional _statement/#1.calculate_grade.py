@@ -1,6 +1,6 @@
 '''
 
-rite a Python program using if, elif, and else to assign grades based on the score.
+Write a Python program using if, elif, and else to assign grades based on the score.
 
 Try these scores: 95, 85, 75, 65, 45.
 
